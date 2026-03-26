@@ -48,10 +48,5 @@
 "lighting": "soft spotlight on subject, dark vignette on background"
 },
 "mood": "mysterious, confident, standing out from the crowd",
-"watermark": {
-"shape": "4-pointed star",
-"color": "white",
-"position": "bottom-right corner"
-}
 }
 }
